@@ -1,4 +1,4 @@
-# -hw01-hello
+# hw01-hello
 
 Hello!
 My name is Nina
